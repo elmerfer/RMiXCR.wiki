@@ -1,14 +1,2 @@
-Welcome to the RMiXCR wiki!
+The RMiXCR library provides wrapper function to mask the installation and use of the [MiXCR](https://mixcr.readthedocs.io/en/) software for TCR recognition on RNAseq samples.
 
-[1] "/media/respaldo4t/Paquetes//Software"
-
-$mixcr
-$mixcr$path
-[1] "/media/respaldo4t/Paquetes//Software/mixcr-3.0.13/"
-
-$mixcr$command
-[1] "/media/respaldo4t/Paquetes//Software/mixcr-3.0.13/mixcr.jar"
-
-$mixcr$base.args
-[1] "-Xmx4g"                                                           "-Xms3g"                                                          
-[3] "-jar /media/respaldo4t/Paquetes//Software/mixcr-3.0.13/mixcr.jar"
